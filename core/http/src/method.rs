@@ -4,6 +4,7 @@ use std::str::FromStr;
 self::define_methods! {
     // enum variant   method name         body   safe idempotent [RFC,section]
     Get               "GET"               maybe  yes  yes        [9110,9.3.1]
+    Query             "QUERY"             yes    yes  yes        [10008,2]
     Head              "HEAD"              maybe  yes  yes        [9110,9.3.2]
     Post              "POST"              yes    no   no         [9110,9.3.3]
     Put               "PUT"               yes    no   yes        [9110,9.3.4]
