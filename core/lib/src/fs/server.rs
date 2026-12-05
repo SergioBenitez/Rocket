@@ -80,6 +80,13 @@ use crate::fs::rewrite::*;
 /// }
 /// ```
 ///
+/// The [`relative!`] macro expands to an absolute path based on `CARGO_MANIFEST_DIR`
+/// when the crate is compiled. This is suitable for files that remain with the
+/// crate, but the resulting path is tied to the build environment. If the
+/// `static` directory is deployed separately with the application, use a runtime
+/// relative path such as `FileServer::new("static")` instead. Relative paths passed
+/// to `FileServer::new` are resolved from the process's current working directory.
+///
 /// [`relative!`]: crate::fs::relative!
 #[derive(Clone)]
 pub struct FileServer {
