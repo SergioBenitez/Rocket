@@ -316,8 +316,13 @@ ORMs like [Diesel] via the [`rocket_sync_db_pools`] library, which you may wish
 to explore. Usage is similar, but not identical, to `rocket_db_pools`. See the
 crate docs for complete usage details.
 
+Note that `rocket_db_pools` also supports Diesel through its
+`diesel_postgres`, `diesel_mysql`, and `diesel_sqlite` features, which use
+[`diesel-async`]. To use Diesel with an `async` driver, prefer those.
+
 [`rocket_sync_db_pools`]: @api/v0.6-rc/rocket_sync_db_pools/index.html
 [diesel]: https://diesel.rs/
+[`diesel-async`]: https://docs.rs/diesel-async
 
 ### Examples
 
